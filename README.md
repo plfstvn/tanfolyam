@@ -1,0 +1,2 @@
+# tanfolyam
+első git projekt
